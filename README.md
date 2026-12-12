@@ -105,7 +105,7 @@ Plus three test-harness traps that hide leaks during QA: filling a form before h
 
 ## Bundled tools
 
-Standard-library Python, no network, read-only. Tested on Python 3.9 and 3.13 in CI.
+Standard-library Python, no network, read-only. Tested on Python 3.10 and 3.13 in CI.
 
 ```bash
 python3 skills/localize/scripts/audit_translations.py en.json de.json   # key parity, types, blanks, same-as-source
