@@ -1,0 +1,31 @@
+name: tests
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.9", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Script tests
+        working-directory: skills/localize
+        run: python -m unittest discover -s tests -v
+      - name: Markdown links resolve
+        run: python .github/check_links.py
+      - name: Manifests are valid JSON
+        run: |
+          python -m json.tool .claude-plugin/plugin.json > /dev/null
+          python -m json.tool .claude-plugin/marketplace.json > /dev/null
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Sweep script parses
+        run: node --check skills/localize/assets/visible-english-sweep.js

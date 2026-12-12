@@ -1,0 +1,14 @@
+{
+  "name": "app-localizer",
+  "version": "1.0.0",
+  "description": "Localize any app into any language with Claude, then hunt the English that survives 100% key coverage. Language packs for tr, de, fr, es, pt-BR, ar, ru, ja, zh-CN.",
+  "author": {
+    "name": "OKUTECH",
+    "url": "https://github.com/rollyzm"
+  },
+  "homepage": "https://github.com/rollyzm/localization-with-claude",
+  "repository": "https://github.com/rollyzm/localization-with-claude",
+  "license": "MIT",
+  "keywords": ["localization", "l10n", "i18n", "translation", "icu", "rtl", "next-intl", "flutter", "laravel", "agent-skills"],
+  "skills": "./skills/"
+}

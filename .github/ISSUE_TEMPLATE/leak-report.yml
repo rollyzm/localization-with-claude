@@ -1,0 +1,16 @@
+name: Leak the skill missed
+description: English (or source-language) text that still reached users after running the skill.
+labels: ["leak"]
+body:
+  - type: input
+    id: stack
+    attributes:
+      label: Stack
+      placeholder: e.g. Next.js 16 + next-intl 4, Flutter 3.x, Laravel 12
+  - type: textarea
+    id: leak
+    attributes:
+      label: What leaked and where it came from
+      description: The visible text, the screen/state, and the code pattern that produced it (no private data please).
+    validations:
+      required: true

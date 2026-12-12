@@ -1,0 +1,9 @@
+{
+  "locale": "tr",
+  "entries": [
+    {"source": "Save", "preferred": "Kaydet", "context": "button", "alternatives": [], "avoid": ["Kayıt Et"], "status": "candidate"},
+    {"source": "Order", "preferred": "Sipariş", "context": "commerce", "alternatives": [], "avoid": ["Sıra"], "status": "candidate"},
+    {"source": "Order", "preferred": "Sıralama", "context": "sort order", "alternatives": ["Sıra"], "avoid": [], "status": "candidate"},
+    {"source": "Driver", "preferred": "Sürücü", "context": "ride-hailing", "alternatives": [], "avoid": [], "status": "candidate"}
+  ]
+}

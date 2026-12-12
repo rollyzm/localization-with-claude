@@ -1,0 +1,26 @@
+name: Language pack (new or review)
+description: Propose a new language pack or review an existing one as a native speaker.
+labels: ["language-pack"]
+body:
+  - type: input
+    id: locale
+    attributes:
+      label: Locale code
+      placeholder: e.g. it, pl, ko, pt-PT
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What do you want to do?
+      options:
+        - Write a new pack
+        - Review an existing starter pack (native speaker)
+        - Fix a rule in an existing pack
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Which sections of locales/_template.md, what is wrong or missing, and your source (style guide, CLDR, language authority).

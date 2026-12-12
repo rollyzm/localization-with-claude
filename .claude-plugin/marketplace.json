@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "app-localizer",
+  "description": "Localization skill for Claude Code and other Agent Skills hosts.",
+  "owner": {
+    "name": "OKUTECH",
+    "url": "https://github.com/rollyzm"
+  },
+  "plugins": [
+    {
+      "name": "app-localizer",
+      "description": "Localize any app into any language, then hunt the English that survives 100% key coverage.",
+      "author": { "name": "OKUTECH" },
+      "source": "./",
+      "category": "development"
+    }
+  ]
+}
